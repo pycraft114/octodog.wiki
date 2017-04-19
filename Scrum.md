@@ -2,7 +2,7 @@ Welcome to the octodog wiki!
 
 여기는 스크럼 위키입니다!
 
-#Week1
+# Week1
 
 ## 170417
 
@@ -104,4 +104,4 @@ DB강의에 생각보다 시간이 많이 소요되서 Canvas공부를 거의 �
 ## 170420
 
 ---
-#Week2
+# Week2
