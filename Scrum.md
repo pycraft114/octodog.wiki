@@ -261,3 +261,22 @@ passport회원가입 구현하기
  팀 룰, 코드컨벤션을 팀 활동 초기에 단단히 잡아 놓는게 좋다는걸 느꼈다.
 ```
 ---
+##170424
+
+####박찬우
+
+지금까지 한 일
+```
+FormData() 메소드란?
+생성자 함수와 Object를 통해 코딩하는것의 차이
+passport documentation읽음
+interface와 application programming interface란?
+```
+다음으로 할 일
+```
+FormData를 이용해 db에 유저 회원가입 정보 저장하기
+```
+소감
+```
+나의 멘탈이여
+```
